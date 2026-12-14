@@ -18,7 +18,7 @@ Clear every block on the stage without letting the ball fall past the paddle. Yo
 | Mouse         | Move the paddle |
 | Left click    | Launch the ball |
 | Q / W / E     | Infuse the paddle with fire / ice / lightning. Press the same key again to remove it. |
-| Esc | Pause |
+| Esc           | Pause |
 
 The ball takes on the paddle's element while it sits on the paddle and whenever it bounces off it.
 
