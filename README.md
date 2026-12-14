@@ -8,7 +8,7 @@ The game runs on a small custom entity component system (ECS), described under [
 
 ## Download
 
-A prebuilt Windows version is on the [v1.0 release page](https://github.com/JakeKrong/ArcanaBall/releases/tag/v1.0). Download `ArcanaBall.zip`, extract it and run `ArcanaBall.exe` from the extracted folder.
+A prebuilt Windows version is on the [v1.0 release page](https://github.com/JakeKrong/ArcanaBall/releases/tag/v1.0). Download `ArcanaBall.zip`, extract it and run `ArcanaBall.exe` from the extracted folder to play.
 
 ## How to play
 
